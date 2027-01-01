@@ -2,7 +2,7 @@
 
 ---
 
-**Live site:** [https://ahmed-huzaifa-malik-portfolio.vercel.app/](https://ahmed-huzaifa-malik-persona-portfolio.vercel.app/)
+**Live site:** https://ahmed-huzaifa-malik-persona-portfolio.vercel.app
  
 ---
  
